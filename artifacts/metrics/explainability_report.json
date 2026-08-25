@@ -1,0 +1,59 @@
+{
+  "TLR": {
+    "type": "standardized_linear_coefficients",
+    "note": "value = effect of a +1 std-dev change in this feature; comparable across features",
+    "values": {
+      "Student_Faculty_Ratio": -10.9127,
+      "Faculty_Salary_per_Faculty_Lakh": 11.054,
+      "Infra_Lab_Expenditure_per_Student_Lakh": 7.2687,
+      "Library_Expenditure_per_Student_Lakh": 0.3177,
+      "Expenditure_per_Student_Lakh": -10.9182,
+      "PhD_Student_Ratio": -4.2226
+    }
+  },
+  "OI": {
+    "type": "standardized_linear_coefficients",
+    "note": "value = effect of a +1 std-dev change in this feature; comparable across features",
+    "values": {
+      "Female_Percentage": 3.9065,
+      "Outside_State_Pct": 5.156,
+      "International_Pct": 0.6561,
+      "EWS_Pct": 1.838,
+      "SC_ST_OBC_Pct": 0.5223
+    }
+  },
+  "Perception": {
+    "type": "standardized_linear_coefficients",
+    "note": "value = effect of a +1 std-dev change in this feature; comparable across features",
+    "values": {
+      "Prior_NIRF_Score": 0.6484,
+      "Prior_NIRF_Rank": -0.2306,
+      "Prior_Perception": 24.2833,
+      "Publications_per_Faculty": 0.4603
+    }
+  },
+  "RPC": {
+    "type": "shap_mean_abs",
+    "values": {
+      "Consultancy_per_Faculty": 5.7218,
+      "Patents_per_Faculty": 2.3027,
+      "Research_Funding_per_Faculty": 2.2156,
+      "Citations_per_Faculty": 2.0373,
+      "Citations_per_Publication": 1.3054,
+      "Thesis_per_PhD_Student": 1.0934,
+      "Thesis_per_Faculty": 0.9998,
+      "Sponsored_Projects_per_Faculty": 0.6539,
+      "Publications_per_Faculty": 0.4799
+    }
+  },
+  "GO": {
+    "type": "shap_mean_abs",
+    "values": {
+      "Graduation_Rate": 3.593,
+      "Higher_Studies_Percentage": 2.331,
+      "Placed_of_Graduated": 0.7429,
+      "Placement_Rate": 0.6911,
+      "Median_Salary_LPA": 0.5912
+    }
+  }
+}
