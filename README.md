@@ -1,4 +1,4 @@
-# Institutional Performance Twin — NIRF & NAAC
+# Institutional Performance Twin - NIRF & NAAC
 
 A parameter-driven predictive digital twin for university NIRF ranking and
 NAAC performance, built on 2021-2025 panel data for 28 top Indian
@@ -7,8 +7,7 @@ NIRF pillar scores and composite rank, benchmarks it against peers,
 simulates the effect of changing inputs, and recommends where to allocate
 limited resources for the highest predicted score gain.
 
-**Live**: backend on Render, frontend on Render -- see each subfolder's
-README for local setup.
+**Live**: [https://nirf-naac-frontend.onrender.com/](https://nirf-naac-frontend.onrender.com/) — backend on Render, frontend on Render, see each subfolder's README for local setup.
 
 ## What's actually real here, stated plainly
 
