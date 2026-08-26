@@ -5,10 +5,10 @@ Converts a predicted NAAC CGPA into the official letter grade band. This is a
 FIXED LOOKUP TABLE from NAAC's published grading scale -- NOT learned from
 data, because our labeled sample cannot support learning it (see warning below).
 
-CRITICAL LIMITATION (surfaced during Phase-11 pre-frontend audit, not earlier):
+CRITICAL LIMITATION:
 Our 42 labeled NAAC rows come from only 9 universities and span ONLY the
 A++ and A+ bands (CGPA 3.35-3.91). None of A, B++, B+, B, C, or D ever
-appear in this dataset. The regression model (Phase 7, R2_cv=0.073) has
+appear in this dataset. The regression model R2_cv=0.073) has
 therefore NEVER seen what a lower-performing institution's drivers look
 like. If this mapper returns anything below A+ for a given prediction,
 that prediction is a pure extrapolation with zero supporting training

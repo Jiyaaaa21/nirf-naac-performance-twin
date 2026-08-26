@@ -1,10 +1,6 @@
 """
 tests/test_no_cv_leakage.py
 
-Guards the second critical invariant: Group K-Fold by University. With only
-28 institutions, a random split would let the same university's other years
-leak into training and inflate R2 -- this looks better and is WRONG. This
-test fails loudly if that regression is ever (re)introduced.
 """
 import sys
 import os

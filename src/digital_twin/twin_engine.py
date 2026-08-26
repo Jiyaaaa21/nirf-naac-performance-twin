@@ -14,11 +14,6 @@ processed_dataset.csv) and a set of lever overrides, this module:
   4. interpolates an approximate cohort-relative rank
   5. predicts NAAC CGPA (flagged low-confidence per Phase 7/8 findings)
 
-Also provides peer-benchmarking and marginal-impact-ranking utilities used by
-the Recommendation Engine (Phase 10).
-
-NOT UI code. The dashboard (Phase 11) imports and calls into this module —
-it does not reimplement any of this logic.
 """
 import numpy as np
 import pandas as pd

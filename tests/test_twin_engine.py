@@ -1,9 +1,5 @@
 """
 tests/test_twin_engine.py
-
-Locks in the Phase 9 validation result. If a future change to twin_engine.py
-or a retrained model silently breaks accuracy, this test catches it instead
-of it being discovered only when the dashboard "looks wrong."
 """
 import sys
 import os

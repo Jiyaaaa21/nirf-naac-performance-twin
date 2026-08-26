@@ -1,4 +1,4 @@
-# Backend — Institutional Performance Twin API
+# Backend - Institutional Performance Twin API
 
 FastAPI service wrapping the trained NIRF/NAAC digital twin. Every endpoint
 traces to either the real dataset (`../data/processed/processed_dataset.csv`),

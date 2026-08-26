@@ -1,10 +1,4 @@
-# Full local development environment -- notebooks, tests, EDA/explainability
-# plots, everything. NOT what gets deployed (see backend/requirements.txt
-# for the lean, production-only dependency list).
-#
-# All versions verified compatible with Python 3.10 (checked against real
-# PyPI wheel availability, not assumed) -- see backend/requirements.txt's
-# comment for why exact pins matter here (pickle/version compatibility).
+
 
 # --- Backend API (only needed if running the API locally too) ---
 fastapi==0.141.1

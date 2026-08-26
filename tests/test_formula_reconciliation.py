@@ -1,10 +1,5 @@
 """
 tests/test_formula_reconciliation.py
-
-Guards the single most important invariant in this project: the NIRF
-composite formula. If someone changes a weight in twin_engine.py without
-updating it here (or vice versa), this test must fail loudly -- a silently
-wrong formula would invalidate every prediction downstream.
 """
 import sys
 import os

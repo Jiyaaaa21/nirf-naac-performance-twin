@@ -1,12 +1,6 @@
 """
 backend/main.py
 FastAPI backend for the Institutional Performance Twin.
-
-Does NOT reimplement any modeling/simulation logic -- every endpoint calls
-directly into src/digital_twin/twin_engine.py and
-src/recommendation/recommendation_engine.py, both already validated across
-Phases 7-10 (notebooks 04-07). This file is a thin HTTP wrapper, nothing more.
-
 Run:  uvicorn main:app --reload --port 8000   (from inside backend/)
 """
 import sys
