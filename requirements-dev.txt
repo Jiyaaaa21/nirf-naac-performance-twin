@@ -1,0 +1,41 @@
+# Full local development environment -- notebooks, tests, EDA/explainability
+# plots, everything. NOT what gets deployed (see backend/requirements.txt
+# for the lean, production-only dependency list).
+#
+# All versions verified compatible with Python 3.10 (checked against real
+# PyPI wheel availability, not assumed) -- see backend/requirements.txt's
+# comment for why exact pins matter here (pickle/version compatibility).
+
+# --- Backend API (only needed if running the API locally too) ---
+fastapi==0.141.1
+uvicorn[standard]
+pydantic==2.13.4
+
+# --- Core data / ML ---
+pandas==2.2.3
+numpy==2.2.6
+scikit-learn==1.7.2
+joblib==1.5.3
+
+# --- Model candidates compared in notebook 04 ---
+# (not used by any final saved model -- TLR/OI/Perception use
+# LinearRegression, RPC/GO use CatBoost, NAAC uses RandomForest -- but
+# needed to re-run notebook 04's full candidate comparison)
+xgboost==3.2.0
+lightgbm==4.7.0
+catboost==1.2.10
+
+# --- Reading the raw dataset (Final_Master_Dataset_updated.xlsx) ---
+openpyxl==3.1.5
+
+# --- Notebook-only: EDA (02) and explainability (05) plots/SHAP ---
+matplotlib==3.10.8
+seaborn==0.13.2
+shap==0.49.1
+
+# --- Tests ---
+pytest==9.1.1
+
+# --- Running the notebooks locally (Colab/Kaggle already have these) ---
+jupyterlab
+ipykernel
