@@ -6,7 +6,7 @@ import type {
   PillarTrendPoint, CohortTableRow, PillarCorrelations,
 } from '../types/api'
 
-const client = axios.create({ baseURL: '/api' })
+const client = axios.create({ baseURL: import.meta.env.VITE_API_URL || '/api' })
 
 export const api = {
   listUniversities: () => client.get<string[]>('/universities').then((r) => r.data),
