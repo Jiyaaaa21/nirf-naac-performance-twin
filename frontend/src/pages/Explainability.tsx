@@ -74,7 +74,7 @@ export default function Explainability() {
         <div className="flex items-start gap-2.5 bg-accent-bg rounded-xl p-3.5">
           <IconInfoCircle size={16} stroke={1.75} className="text-accent-text shrink-0 mt-0.5" />
           <span className="text-[12px] text-accent-text leading-relaxed">
-            {activePillar} is predicted by <strong className="font-medium">{modelInfo.model}</strong>, cross-validated R\u00b2 = {modelInfo.r2_cv}, MAE = {modelInfo.mae_cv} (n={modelInfo.n}).
+            {activePillar} is predicted by <strong className="font-medium">{modelInfo.model}</strong>, cross-validated R² = {modelInfo.r2_cv}, MAE = {modelInfo.mae_cv} (n={modelInfo.n}).
             {entry?.type !== 'shap_mean_abs'
               ? ' As a linear model, values above are exact effect sizes, not approximations.'
               : ' As a tree ensemble, values above are mean absolute SHAP contributions -- direction (positive/negative) is not shown by this aggregate view.'}

@@ -34,12 +34,12 @@ export default function ConfidenceRing({ pillars }: { pillars: PillarR2[] }) {
           </svg>
           <div className="absolute inset-0 flex flex-col items-center justify-center">
             <span className="font-display text-[28px] font-extrabold text-text-primary">{pct}%</span>
-            <span className="text-[10px] text-text-muted">avg R\u00b2</span>
+            <span className="text-[10px] text-text-muted">avg R²</span>
           </div>
         </div>
         <div className="flex-1">
           <div className="text-[14.5px] font-bold text-text-primary font-display">Twin confidence</div>
-          <div className="text-[12px] text-text-muted mt-0.5 mb-3">Average cross-validated R\u00b2 across all 5 pillar models</div>
+          <div className="text-[12px] text-text-muted mt-0.5 mb-3">Average cross-validated R² across all 5 pillar models</div>
           <button
             onClick={() => setExpanded((e) => !e)}
             className="flex items-center gap-1 text-[11.5px] font-medium text-accent-text hover:text-accent-hover transition-colors"

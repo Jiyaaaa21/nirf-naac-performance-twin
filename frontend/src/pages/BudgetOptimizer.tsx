@@ -43,7 +43,7 @@ export default function BudgetOptimizer() {
           <div className="flex-1">
             <div className="flex justify-between text-[12.5px] mb-1.5">
               <span className="text-text-secondary">Discretionary budget</span>
-              <span className="font-medium text-accent-text">\u20b9{budget} Cr</span>
+              <span className="font-medium text-accent-text">₹{budget} Cr</span>
             </div>
             <input type="range" min={10} max={300} step={10} value={budget} onChange={(e) => setBudget(Number(e.target.value))} />
           </div>
@@ -81,8 +81,8 @@ export default function BudgetOptimizer() {
             </Card>
             <Card>
               <div className="text-[11px] text-text-secondary mb-1">Budget spent</div>
-              <div className="font-display text-[22px] font-semibold text-text-primary">\u20b9{result.budget_spent_cr} Cr</div>
-              <div className="text-[11px] text-text-muted mt-0.5">\u20b9{result.budget_unspent_cr} Cr unspent</div>
+              <div className="font-display text-[22px] font-semibold text-text-primary">₹{result.budget_spent_cr} Cr</div>
+              <div className="text-[11px] text-text-muted mt-0.5">₹{result.budget_unspent_cr} Cr unspent</div>
             </Card>
           </div>
 
@@ -93,7 +93,7 @@ export default function BudgetOptimizer() {
                   <CartesianGrid strokeDasharray="3 3" stroke="rgba(47,43,61,0.06)" horizontal={false} />
                   <XAxis type="number" tick={{ fill: '#a5a3b0', fontSize: 11 }} axisLine={false} tickLine={false} />
                   <YAxis type="category" dataKey="lever" tick={{ fill: '#6e6b7b', fontSize: 11 }} axisLine={false} tickLine={false} width={220} />
-                  <Tooltip contentStyle={{ borderRadius: 10, border: '1px solid rgba(47,43,61,0.10)', fontSize: 12, background: '#ffffff', color: '#2f2b3d' }} formatter={(v: any) => [`\u20b9${v} Cr`, 'Allocated']} />
+                  <Tooltip contentStyle={{ borderRadius: 10, border: '1px solid rgba(47,43,61,0.10)', fontSize: 12, background: '#ffffff', color: '#2f2b3d' }} formatter={(v: any) => [`₹${v} Cr`, 'Allocated']} />
                   <Bar dataKey="cr" radius={[0, 4, 4, 0]}>
                     {allocationChartData.map((d, i) => <Cell key={i} fill={d.fill} />)}
                   </Bar>
@@ -113,6 +113,9 @@ export default function BudgetOptimizer() {
                   <Line type="monotone" dataKey="score" stroke="#7367f0" strokeWidth={2} dot={false} />
                 </LineChart>
               </ResponsiveContainer>
+            </div>
+            <div className="text-[11px] text-text-muted mt-2 leading-relaxed">
+              This line stays close to straight because the same lever wins the marginal-ROI check at every step (see "Allocation by lever" above) &mdash; the underlying model for that pillar has a roughly constant, not diminishing, return within this budget range. A curve that visibly bends would mean a different lever took over partway through.
             </div>
           </Card>
         </>
